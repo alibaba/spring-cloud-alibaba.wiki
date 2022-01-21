@@ -6,7 +6,7 @@ Dubbo Spring Cloud 基于 Dubbo Spring Boot 2.7.1[1] 和 Spring Cloud 2.x 开发
 Dubbo Spring Cloud 首个 Preview Release，随同 Spring Cloud Alibaba `0.2.2.RELEASE` 和  `0.9.0.RELEASE` 一同发布[2]，
 分别对应 Spring Cloud Finchley[3] 与 Greenwich[4] (下文分别简称为 “F” 版 和 “G” 版) 。
 
-目前 Dubbo Spring Cloud 仍处于 preview 阶段，请等待成熟后再应用于生产环境。
+目前 Dubbo Spring Cloud 仍处于 preview 阶段，**不建议**应用于生产环境。如果希望实现 Spring Cloud 应用调用 Dubbo 服务，建议先直接通过 Spring Boot 将 Dubbo 服务暴露为 RESTful API 的方式以供对外调用。
 
 
 
