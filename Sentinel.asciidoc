@@ -291,7 +291,7 @@ https://github.com/alibaba/Sentinel/wiki/%E7%BD%91%E5%85%B3%E9%99%90%E6%B5%81[�
 </dependency>
 ```
 
-同时请将 `spring.cloud.sentinel.filter.enabled` 配置项置为 false（若在网关流控控制台上看到了 URL 资源，就是此配置项没有置为 false）。Sentinel 网关流控默认的粒度是 route 维度以及自定义 API 分组维度，默认**不支持 URL 粒度**。
+同时请将 `spring.cloud.sentinel.filter.enabled` 配置项置为 false（若在网关流控控制台上看到了 URL 资源，就是此配置项没有置为 false）。Sentinel 网关流控默认的粒度是 route 维度以及自定义 API 分组维度，默认**不支持 URL 粒度**。如需细化到 URL 粒度，请参考[网关流控文档](https://sentinelguard.io/zh-cn/docs/api-gateway-flow-control.html)自定义 API 分组。
 
 ### Spring Cloud Gateway 支持
 
@@ -316,7 +316,7 @@ https://github.com/alibaba/Sentinel/wiki/%E7%BD%91%E5%85%B3%E9%99%90%E6%B5%81[�
 </dependency>
 ```
 
-同时请将 `spring.cloud.sentinel.filter.enabled` 配置项置为 false（若在网关流控控制台上看到了 URL 资源，就是此配置项没有置为 false）。Sentinel 网关流控默认的粒度是 route 维度以及自定义 API 分组维度，默认**不支持 URL 粒度**。
+同时请将 `spring.cloud.sentinel.filter.enabled` 配置项置为 false（若在网关流控控制台上看到了 URL 资源，就是此配置项没有置为 false）。Sentinel 网关流控默认的粒度是 route 维度以及自定义 API 分组维度，默认**不支持 URL 粒度**。如需细化到 URL 粒度，请参考[网关流控文档](https://sentinelguard.io/zh-cn/docs/api-gateway-flow-control.html)自定义 API 分组。
 
 **注意**：网关流控规则数据源类型是 `gw-flow`，若将网关流控规则数据源指定为 flow 则不生效。
 
