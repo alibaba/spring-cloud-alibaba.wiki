@@ -33,4 +33,4 @@
 	- [OSS](https://github.com/alibaba/aliyun-spring-boot/tree/master/aliyun-spring-boot-samples/aliyun-oss-spring-boot-sample)
 	- [SMS](https://github.com/alibaba/aliyun-spring-boot/tree/master/aliyun-spring-boot-samples/aliyun-sms-spring-boot-sample)
 - [awesome spring cloud alibaba](https://github.com/alibaba/spring-cloud-alibaba/wiki/awesome-spring-cloud-alibaba)
-- 升级指南
+- [2021.0.1.1升级指南](https://github.com/alibaba/spring-cloud-alibaba/blob/2022.x/spring-cloud-alibaba-docs/src/main/asciidoc-zh/sca-upgrade-guide.adoc)
