@@ -34,5 +34,5 @@ Spring Cloud Alibaba 致力于提供微服务开发的一站式解决方案。�
 
 - 社区
    - [Spring Cloud Alibaba 城市社区meetup](https://github.com/alibaba/spring-cloud-alibaba/wiki/Spring-Cloud-Alibaba-%E5%9F%8E%E5%B8%82%E7%A4%BE%E5%8C%BA-meetup)
-   - [社区双周会](https://shimo.im/docs/68HpPTRkchWXRtgX)
+   - [社区双周会](https://www.yuque.com/spring-cloud-alibaba/xgu1l3/pgmd2a)
    - [社区建设文档](https://www.yuque.com/spring-cloud-alibaba/xgu1l3/ideo04)
