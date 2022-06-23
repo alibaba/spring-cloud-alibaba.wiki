@@ -9,6 +9,7 @@
 |====
 ^|Spring Cloud Alibaba Version ^|Spring Cloud Version ^|Spring Boot Version
 |2021.0.1.0*|Spring Cloud 2021.0.1|2.6.3
+|2021.1|Spring Cloud 2020.0.1 |2.4.2
 |====
 
 
@@ -20,7 +21,6 @@
 |====
 ^|Spring Cloud Alibaba Version ^|Spring Cloud Version ^|Spring Boot Version
 |2.2.7.RELEASE*|Spring Cloud Hoxton.SR12|2.3.12.RELEASE
-|2021.1|Spring Cloud 2020.0.1 |2.4.2
 |2.2.6.RELEASE|Spring Cloud Hoxton.SR9|2.3.2.RELEASE
 |2.1.4.RELEASE|Spring Cloud Greenwich.SR6|2.1.13.RELEASE
 |2.2.1.RELEASE|Spring Cloud Hoxton.SR3|2.2.5.RELEASE
