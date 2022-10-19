@@ -35,7 +35,7 @@
 
 
 == 组件版本关系
-每个 Spring Cloud Alibaba 版本及其自身所适配的各组件对应版本如下表所示：
+每个 Spring Cloud Alibaba 版本及其自身所适配的各组件对应版本如下表所示（注意，Spring Cloud Dubbo 从 2021.0.1.0 起已被移除出主干，不再随主干演进）：
 
 :frame: topbot
 [width="60%",options="header"]
