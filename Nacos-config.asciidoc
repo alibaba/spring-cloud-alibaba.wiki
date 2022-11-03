@@ -2,7 +2,7 @@
 
 Nacos 提供用于存储配置和其他元数据的 key/value 存储，为分布式系统中的外部化配置提供服务器端和客户端支持。使用 Spring Cloud Alibaba Nacos Config，您可以在 Nacos Server 集中管理你 Spring Cloud 应用的外部属性配置。
 
-Spring Cloud Alibaba Nacos Config 是 Config Server 和 Client 的替代方案，客户端和服务器上的概念与 Spring Environment 和 PropertySource 有着一致的抽象，在特殊的 bootstrap 阶段，配置被加载到 Spring 环境中。当应用程序通过部署管道从开发到测试再到生产时，您可以管理这些环境之间的配置，并确保应用程序具有迁移时需要运行的所有内容。
+Spring Cloud Alibaba Nacos Config 是 Config Server 和 Client 的替代方案，客户端和服务器上的概念与 Spring Environment 和 PropertySource 有着一致的抽象，在特殊的 bootstrap 阶段，配置被加载到 Spring 环境中。当应用程序从开发到测试再到生产时，您可以管理这些环境之间的配置，并确保应用程序具有迁移时需要运行的所有内容。
 
 === 快速开始
 
@@ -24,7 +24,7 @@ Group  :    DEFAULT_GROUP
             user.age=90
 ----
 
-NOTE: 注意dataid是以 properties(默认的文件扩展名方式)为扩展名。
+NOTE: 注意dataId是以 properties(默认的文件扩展名方式)为扩展名。
 
 ===== 客户端使用方式
 
@@ -77,11 +77,11 @@ user name :nacos-config-properties; age: 90
 2018-11
 ----
 
-=== 基于 dataid 为 yaml 的文件扩展名配置方式
+=== 基于 dataId 为 yaml 的文件扩展名配置方式
 
 spring-cloud-starter-alibaba-nacos-config 对于 yaml 格式也是完美支持的。这个时候只需要完成以下两步：
 
-1、在应用的 bootstrap.properties 配置文件中显示的声明 dataid 文件扩展名。如下所示
+1、在应用的 bootstrap.properties 配置文件中显示的声明 dataId 文件扩展名。如下所示
 
 .bootstrap.properties
 [source,yaml]
@@ -89,7 +89,7 @@ spring-cloud-starter-alibaba-nacos-config 对于 yaml 格式也是完美支持�
 spring.cloud.nacos.config.file-extension=yaml
 ----
 
-2、在 Nacos 的控制台新增一个dataid为yaml为扩展名的配置，如下所示：
+2、在 Nacos 的控制台新增一个dataId为yaml为扩展名的配置，如下所示：
 
 [source,subs="normal"]
 ----
@@ -153,7 +153,7 @@ NOTE: 你可以通过配置 `spring.cloud.nacos.config.refresh.enabled=false` �
 
 === 可支持profile粒度的配置
 
-spring-cloud-starter-alibaba-nacos-config 在加载配置的时候，不仅仅加载了以 dataid 为 `${spring.application.name}.${file-extension:properties}`   为前缀的基础配置，还加载了dataid为 `${spring.application.name}-${profile}.${file-extension:properties}` 的基础配置。在日常开发中如果遇到多套环境下的不同配置，可以通过Spring 提供的 `${spring.profiles.active}` 这个配置项来配置。
+spring-cloud-starter-alibaba-nacos-config 在加载配置的时候，不仅仅加载了以 dataId 为 `${spring.application.name}.${file-extension:properties}`   为前缀的基础配置，还加载了dataId为 `${spring.application.name}-${profile}.${file-extension:properties}` 的基础配置。在日常开发中如果遇到多套环境下的不同配置，可以通过Spring 提供的 `${spring.profiles.active}` 这个配置项来配置。
 
 [source,properties]
 ----
@@ -162,7 +162,7 @@ spring.profiles.active=develop
 
 NOTE: ${spring.profiles.active} 当通过配置文件来指定时必须放在 bootstrap.properties 文件中。
 
-Nacos 上新增一个dataid为：nacos-config-develop.yaml的基础配置，如下所示：
+Nacos 上新增一个dataId为：nacos-config-develop.yaml的基础配置，如下所示：
 
 [source,subs="normal"]
 ----
@@ -210,7 +210,7 @@ in develop-env enviroment; user name :nacos-config-yaml-update; age: 68
 spring.profiles.active=product
 ----
 
-同时生产环境上 Nacos 需要添加对应 dataid 的基础配置。例如，在生成环境下的 Naocs 添加了dataid为：nacos-config-product.yaml的配置：
+同时生产环境上 Nacos 需要添加对应 dataId 的基础配置。例如，在生成环境下的 Nacos 添加了dataId为：nacos-config-product.yaml的配置：
 
 [source,subs="normal"]
 ----
