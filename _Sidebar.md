@@ -8,7 +8,6 @@
 	   - [Nacos Discovery](https://github.com/alibaba/spring-cloud-alibaba/wiki/Nacos-discovery)
 	   - [Sentinel](https://github.com/alibaba/spring-cloud-alibaba/wiki/Sentinel)
 	   - [RocketMQ](https://github.com/alibaba/spring-cloud-alibaba/wiki/RocketMQ)
-	   - [Dubbo Spring Cloud](https://github.com/alibaba/spring-cloud-alibaba/wiki/Dubbo-Spring-Cloud)
 	- 商业化组件
 	   - [OSS](https://github.com/alibaba/aliyun-spring-boot)
 	   - [SchedulerX](https://github.com/alibaba/aliyun-spring-boot)
@@ -19,7 +18,6 @@
 	   - [Nacos Discovery](https://github.com/alibaba/spring-cloud-alibaba/wiki/Nacos-discovery-en)
 	   - [Sentinel](https://github.com/alibaba/spring-cloud-alibaba/wiki/Sentinel-en)
 	   - [RocketMQ](https://github.com/alibaba/spring-cloud-alibaba/wiki/RocketMQ-en)
-	   - [Dubbo Spring Cloud](https://github.com/alibaba/spring-cloud-alibaba/wiki/Dubbo-Spring-Cloud-en)
 	- Commercial components
 	   - [OSS](https://github.com/alibaba/aliyun-spring-boot)
 	   - [SchedulerX](https://github.com/alibaba/aliyun-spring-boot)
@@ -29,7 +27,6 @@
 	- [Nacos Config](https://github.com/alibaba/spring-cloud-alibaba/blob/master/spring-cloud-alibaba-examples/nacos-example/nacos-config-example/readme-zh.md)
 	- [Nacos Discovery](https://github.com/alibaba/spring-cloud-alibaba/blob/master/spring-cloud-alibaba-examples/nacos-example/nacos-discovery-example/readme-zh.md)
 	- [RocketMQ](https://github.com/alibaba/spring-cloud-alibaba/blob/master/spring-cloud-alibaba-examples/rocketmq-example/readme-zh.md)
-    - [Dubbo Spring Cloud](https://github.com/alibaba/spring-cloud-alibaba/blob/master/spring-cloud-alibaba-examples/spring-cloud-alibaba-dubbo-examples/README_CN.md)
 	- [OSS](https://github.com/alibaba/aliyun-spring-boot/tree/master/aliyun-spring-boot-samples/aliyun-oss-spring-boot-sample)
 	- [SMS](https://github.com/alibaba/aliyun-spring-boot/tree/master/aliyun-spring-boot-samples/aliyun-sms-spring-boot-sample)
 - [awesome spring cloud alibaba](https://github.com/alibaba/spring-cloud-alibaba/wiki/awesome-spring-cloud-alibaba)
