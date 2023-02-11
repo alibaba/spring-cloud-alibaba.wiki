@@ -36,3 +36,7 @@ Spring Cloud Alibaba 致力于提供微服务开发的一站式解决方案。�
    - [Spring Cloud Alibaba 城市社区meetup](https://github.com/alibaba/spring-cloud-alibaba/wiki/Spring-Cloud-Alibaba-%E5%9F%8E%E5%B8%82%E7%A4%BE%E5%8C%BA-meetup)
    - [社区双周会](https://www.yuque.com/spring-cloud-alibaba/xgu1l3/pgmd2a)
    - [社区建设文档](https://www.yuque.com/spring-cloud-alibaba/xgu1l3/ideo04)
+
+## 其他
+阿里巴巴在微服务领域深耕多年，针对微服务的大部分领域，都有对应的解决方案，下图为阿里巴巴微服务解决方案全景图：
+![](https://sca-storage.oss-cn-hangzhou.aliyuncs.com/official-project/panoramic-picture-of-alibaba-microservices.png)
