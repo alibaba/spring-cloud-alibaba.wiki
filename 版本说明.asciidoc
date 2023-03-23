@@ -20,7 +20,8 @@
 [width="60%",options="header"]
 |====
 ^|Spring Cloud Alibaba Version ^|Spring Cloud Version ^|Spring Boot Version
-|2021.0.4.0*|Spring Cloud 2021.0.4|2.6.11
+|2021.0.5.0*|Spring Cloud 2021.0.5|2.6.13
+|2021.0.4.0|Spring Cloud 2021.0.4|2.6.11
 |2021.0.1.0|Spring Cloud 2021.0.1|2.6.3
 |2021.1|Spring Cloud 2020.0.1 |2.4.2
 |====
@@ -54,6 +55,7 @@
 [width="60%",options="header"]
 |====
 ^|Spring Cloud Alibaba Version ^|Sentinel Version ^|Nacos Version ^| RocketMQ Version ^| Dubbo Version ^| Seata Version
+| 2021.0.5.0 |1.8.6|2.2.0|4.9.4|~| 1.6.1
 | 2.2.10-RC1 |1.8.6|2.2.0|4.9.4|~| 1.6.1
 | 2022.0.0.0-RC1 |1.8.6|2.2.1-RC|4.9.4|~| 1.6.1
 | 2.2.9.RELEASE |1.8.5|2.1.0|4.9.4|~| 1.5.2
