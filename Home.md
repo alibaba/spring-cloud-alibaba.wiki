@@ -39,4 +39,4 @@ Spring Cloud Alibaba 致力于提供微服务开发的一站式解决方案。�
 
 ## 其他
 阿里巴巴在微服务领域深耕多年，针对微服务的大部分领域，都有对应的解决方案，下图为阿里巴巴微服务解决方案全景图：
-![](https://img.alicdn.com/imgextra/i2/O1CN01J8mXUh23FYmg2uXdl_!!6000000007226-0-tps-2858-1282.jpg)
+![](https://img.alicdn.com/imgextra/i3/O1CN01AGr9tL1muShhDmuzn_!!6000000005014-0-tps-2874-1404.jpg)
