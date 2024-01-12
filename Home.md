@@ -32,7 +32,7 @@ Spring Cloud Alibaba 致力于提供微服务开发的一站式解决方案。�
    - [Appactive](https://github.com/alibaba/spring-cloud-alibaba/blob/2.2.x/spring-cloud-alibaba-examples/appactive-example/readme-zh.md)
 
 - 社区
-   - [维护团队](https://github.com/alibaba/spring-cloud-alibaba/blob/2021.x/spring-cloud-alibaba-docs/src/main/asciidoc-zh/community/steering-committer.adoc)
+   - [维护团队](https://sca.aliyun.com/zh-cn/community/developer/developers_dev)
    - [Spring Cloud Alibaba 城市社区meetup](https://github.com/alibaba/spring-cloud-alibaba/wiki/Spring-Cloud-Alibaba-%E5%9F%8E%E5%B8%82%E7%A4%BE%E5%8C%BA-meetup)
    - [社区双周会](https://www.yuque.com/spring-cloud-alibaba/xgu1l3/pgmd2a)
    - [社区建设文档](https://www.yuque.com/spring-cloud-alibaba/xgu1l3/ideo04)
